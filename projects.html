@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects - Shahzaib</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Shahzaib</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="projects">
+            <h1>My Projects</h1>
+            <div class="project-grid">
+                <div class="card">
+                    <img src="Portfolio Website.jpg" alt="Project 1">
+                    <h3>Portfolio Website</h3>
+                    <p>A responsive portfolio website built with HTML, CSS, and JS.</p>
+                    <a href="#">View</a>
+                </div>
+                <div class="card">
+                    <img src="To-Do App.jpg" alt="Project 2">
+                    <h3>To-Do App</h3>
+                    <p>A simple task management app with JavaScript interactivity.</p>
+                    <a href="#">View</a>
+                </div>
+                <div class="card">
+                    <img src="Blog Page.jpg" alt="Project 3">
+                    <h3>Blog Page</h3>
+                    <p>A clean blog page template with hover animations.</p>
+                    <a href="#">View</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Popup -->
+    <div id="projectModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <img id="modalImage" src="" alt="Project">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Shahzaib. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
